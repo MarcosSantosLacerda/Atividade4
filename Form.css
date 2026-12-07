@@ -1,0 +1,106 @@
+/* Formulário de cadastro/edição e avisos de erro */
+.pokemon-form {
+  display: grid;
+  gap: 18px;
+  padding: 28px;
+}
+
+.pokemon-form h2 {
+  padding-right: 44px;
+}
+
+.pokemon-form__field {
+  display: grid;
+  gap: 6px;
+}
+
+.pokemon-form__field span,
+.pokemon-form__types legend {
+  color: var(--muted);
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+.pokemon-form__field input {
+  width: 100%;
+  min-height: 44px;
+  padding: 0 14px;
+  background: var(--surface-2);
+  border: 1.5px solid var(--line);
+  border-radius: var(--radius-control);
+}
+
+.pokemon-form__field input:focus {
+  border-color: var(--accent);
+  outline-offset: 0;
+}
+
+.pokemon-form__stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 14px;
+}
+
+.pokemon-form__types {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.pokemon-form__types legend {
+  margin-bottom: 8px;
+  padding: 0;
+}
+
+.pokemon-form__type {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border: 1.5px solid var(--line);
+  border-radius: 999px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.pokemon-form__type.is-on {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--accent-ink);
+}
+
+.pokemon-form__actions {
+  display: flex;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.notice {
+  margin: 0;
+  padding: 10px 14px;
+  border-radius: var(--radius-control);
+  font-size: 0.95rem;
+}
+
+.notice--error {
+  background: color-mix(in srgb, var(--accent) 14%, var(--surface));
+  border: 1.5px solid var(--accent);
+}
+
+.btn--danger {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.btn--danger.is-confirming {
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+
+.toolbar__row .btn--new {
+  margin-left: auto;
+}
